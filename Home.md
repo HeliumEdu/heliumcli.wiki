@@ -1,3 +1,3 @@
-This documentation should give better insight into the `helium-cli`, how it works, and how it can be customized in used in your own projects.
+This documentation should give better insight into the `helium-cli`, how it works, and how it can be customized in used in your own projects. To get started, have a look at the [Installation](Installation) page, then move on to other pages to better understand the commands that come with this tool.
 
 For further example usage, see Helium's [deploy](https://github.com/HeliumEdu/deploy) project, which utilizes this tool.
