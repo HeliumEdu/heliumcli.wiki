@@ -14,7 +14,7 @@ The following environment variables can be override. Their defaults can be found
 * `HELIUMCLI_SERVER_BIN_FILENAME` - the relative path of the server executable for each project (if one exists)
 * `HELIUMCLI_ANSIBLE_RELATIVE_DIR` - where Ansible configurations, used for deployment, live relative to this tool
 * `HELIUMCLI_ANSIBLE_COPYRIGHT_NAME_VAR` - the name of the Ansible variable that contains copyright information for updating headers
-* `HELIUMCLI_HOST_PROVISION_COMMAND`
+* `HELIUMCLI_HOST_PROVISION_COMMAND` - a command (or chain of commands) that will be run immediately after SSHing into every host node—the default is to install Python
 * `HELIUMCLI_VERSION_INFO_PROJECT` - the project that holds the master version file
 * `HELIUMCLI_VERSION_INFO_PATH` - the location of the version file, relative to `VERSION_INFO_PROJECT`
 
