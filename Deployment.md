@@ -2,4 +2,4 @@ The `helium-cli` builds are essentially built around Git tags. Thus, the deploym
 
 The deployment command can be viewed by executing `bin/helium-cli deploy-build help`, and we see it takes `<version> <env>` as arguments. So, for example, executing `bin/helium-cli deploy-build 0.1.0 qa --code` would deploy the `0.1.0` tag to QA, but only role actions tagged with `code` in Ansible. Git branches can also be deployed like `bin/helium-cli deploy-build feature-27-branch prod`.
 
-The deployment command will iterate over every role in the appropriate Ansible `<env>.yml` file and run its deployment actions. This can be filtered using the `--role` flag if only certain projects should be deployed.
+On deployment, the Ansible playbook name `<env>.yml` will be run. Every project role within this playbook will be deployed, but this can be filtered to only deploy certain projects using the `--role`.
