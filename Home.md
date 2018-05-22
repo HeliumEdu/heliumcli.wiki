@@ -17,7 +17,7 @@ By default, this tool assumes a directory structures as follows:
       * `env2`
     * `<env1>.yml`
     * `<env2>.yml`
-  * `projects` (do not commit, as this tool will populate this directory)
+  * `projects` (do not commit, as `helium-cli` populates this directory)
     * `proj1`
     * `proj2`
 
