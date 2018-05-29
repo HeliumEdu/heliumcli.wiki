@@ -16,4 +16,4 @@ The following environment variables can be overriden. Their defaults can be foun
 * `HELIUMCLI_VERSION_INFO_PROJECT` - the project that holds the master version file
 * `HELIUMCLI_VERSION_INFO_PATH` - the location of the version file, relative to `VERSION_INFO_PROJECT`
 
-The above configuration will be stored in a file `~/.heliumcli.yml` (this can be overridden with `HELIUMCLI_CONFIG_PATH`). When the `helium-cli` command is run, the values in this configuration are used relative to the directory in which the command is executed.
+The above configuration will be stored in a file `.heliumcli.yml` (this can be overridden with `HELIUMCLI_CONFIG_PATH`). If this file does not already exist in the current directory the `helium-cli` command is being run, you will be prompted to start a new project and create it.
