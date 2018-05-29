@@ -1,6 +1,6 @@
 ### Installation
 
-To install the CLI tool for use in your own project, simply clone it and setup a symlink to `bin/helium-cli`. An example can be found [here](https://github.com/HeliumEdu/deploy/blob/610e47878387d318f487dbb8f16bfb4dc14b17ba/Makefile#L17).
+To install the CLI tool for use in your own project, execute `pip install heliumcli`. The tool is now available by running `helium-cli`.
 
 ### Configuration
 
