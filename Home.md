@@ -20,7 +20,7 @@ By default, this tool assumes a directory structures as follows:
     * `proj1`
     * `proj2`
 
-The assumption is that the root repository contains a valid [Ansible project](http://docs.ansible.com/)
+The assumption is that the root repository contains a valid [Ansible project](http://docs.ansible.com/). When `helium-cli` is first run, a configuration file for the current project (directory) will be created (you'll probably want to commit this file).
 
 When the command `helium-cli update-projects` is first run, `projects` will be populated by cloning all repos of `HELIUMCLI_GIT_PROJECT` matching a project name in the `HELIUMCLI_PROJECTS` list. So, for example, `HELIUMCLI_GIT_PROJECT` defaults to `https://github.com/HeliumEdu` and `HELIUMCLI_PROJECTS` defaults to `["platform", "frontend"]`.
 
