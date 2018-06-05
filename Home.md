@@ -11,7 +11,7 @@ By default, this tool assumes a directory structures as follows:
   * `ansible`
     * `group_vars`
       `all.yml`
-    * `hosts
+    * `hosts`
       * `env1`
       * `env2`
     * `<env1>.yml`
