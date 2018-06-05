@@ -24,4 +24,4 @@ The assumption is that the root repository contains a valid [Ansible project](ht
 
 When the command `helium-cli update-projects` is first run, `projects` will be populated by cloning all repos of `HELIUMCLI_GIT_PROJECT` matching a project name in the `HELIUMCLI_PROJECTS` list. So, for example, `HELIUMCLI_GIT_PROJECT` defaults to `https://github.com/HeliumEdu` and `HELIUMCLI_PROJECTS` defaults to `["platform", "frontend"]`.
 
-This default project structure can be override by modifying the path-related environment variables, as defined [here](Installation-and-Configuration#configuration), prior to installing `helium-cli` in your project.
+This default project structure can be override by modifying the path-related environment variables, as defined [here](Installation-and-Configuration#configuration), prior to initializing a `helium-cli` project.
