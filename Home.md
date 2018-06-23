@@ -2,7 +2,7 @@ This documentation should give better insight into the `helium-cli`, how it work
 
 ### Default Multi-Project Structure
 
-A multi-project setup means there will be a "projects" folder that may contain multiple subprojects. In this setup, deployment configurations then also may live in their own respository, meaning a multi-project setup will have, at a minimum, three repositories. An example of this structure can be found in Helium's [deploy](https://github.com/HeliumEdu/deploy) project.
+A multi-project setup means there will be a "projects" folder that may contain multiple sub-projects. In this setup, deployment configurations then also may live in their own repository, meaning a multi-project setup will have, at a minimum, three repositories (theoretically just two, but only one subproject is going to exist, you may be better off with the single-project structure). An example of this structure can be found in Helium's [deploy](https://github.com/HeliumEdu/deploy) project.
 
 A multi-project directory structure is as follows:
 
@@ -19,8 +19,8 @@ A multi-project directory structure is as follows:
     * `<env1>.yml`
     * `<env2>.yml`
   * `projects` (do not commit, as `helium-cli` manages this directory)
-    * `<proj1>`
-    * `<proj2>`
+    * repo `<proj1>`
+    * repo `<proj2>`
 
 The assumption is that the root repository contains a valid [Ansible project](http://docs.ansible.com/).
 
