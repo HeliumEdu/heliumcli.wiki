@@ -10,15 +10,17 @@ A multi-project directory structure is as follows:
   * `.gitignore` (should contain at least `/projects`)
   * `ansible`
     * `group_vars`
-      `all.yml`
+      * `all.yml`
+      * `<role1>.yml`
+      * `<role2>.yml`
     * `hosts`
-      * `env1`
-      * `env2`
+      * `<env1>`
+      * `<env2>`
     * `<env1>.yml`
     * `<env2>.yml`
   * `projects` (do not commit, as `helium-cli` manages this directory)
-    * `proj1`
-    * `proj2`
+    * `<proj1>`
+    * `<proj2>`
 
 The assumption is that the root repository contains a valid [Ansible project](http://docs.ansible.com/).
 
@@ -32,10 +34,12 @@ A single-project directory structure is as follows:
   * `.gitignore`
   * `ansible`
     * `group_vars`
-      `all.yml`
+      * `all.yml`
+      * `<role1>.yml`
+      * `<role2>.yml`
     * `hosts`
-      * `env1`
-      * `env2`
+      * `<env1>`
+      * `<env2>`
     * `<env1>.yml`
     * `<env2>.yml`
 
