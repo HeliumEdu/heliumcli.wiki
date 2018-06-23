@@ -39,7 +39,7 @@ A single-project directory structure is as follows:
     * `<env1>.yml`
     * `<env2>.yml`
 
-To things need to be configured for the `helium-cli` to work in this single-project setup. First, `projectsRelativeDir` (`HELIUMCLI_PROJECTS_RELATIVE_DIR`) needs to be set to ".", and `versionInfo.project` (`HELIUMCLI_VERSION_INFO_PROJECT`) needs to be ".".
+A few things need to be configured for the `helium-cli` to work in this single-project setup. First, `projectsRelativeDir` (`HELIUMCLI_PROJECTS_RELATIVE_DIR`) needs to be set to ".", and `versionInfo.project` (`HELIUMCLI_VERSION_INFO_PROJECT`) needs to be ".".
 
 ### Defaults
 
