@@ -50,3 +50,7 @@ A few things need to be configured for the `helium-cli` to work in this single-p
 When `helium-cli` is first run, a configuration file for the current project (directory) will be created (you'll probably want to commit this file) using default values. These defaults, including the expected project structures defined above, can be overridden by modifying environment variables, as defined [here](Installation-and-Configuration#configuration), prior to initializing a `helium-cli` project.
 
 When the command `helium-cli update-projects` is first run, `projects` will be populated by cloning all repos of `HELIUMCLI_GIT_PROJECT` matching a project name in the `HELIUMCLI_PROJECTS` list. So, for example, `HELIUMCLI_GIT_PROJECT` defaults to `https://github.com/HeliumEdu` and `HELIUMCLI_PROJECTS` defaults to `["platform", "frontend"]`.
+
+### Template Project
+
+The `helium-cli` template project is initialized from [this repo](https://github.com/HeliumEdu/template-project). More details coming soon.
