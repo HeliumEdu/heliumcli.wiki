@@ -53,4 +53,4 @@ When the command `helium-cli update-projects` is first run, `projects` will be p
 
 ### Template Project
 
-The `helium-cli` template project is initialized from [this repo](https://github.com/HeliumEdu/template-project). More details coming soon.
+The `helium-cli` template project is initialized from the repo found [here](https://github.com/HeliumEdu/template-project). Using the `helium-cli init` command, a preconfigured project, as well as a `.heliumcli` config file, will be generate for you based on the parameters you pass to the command.
