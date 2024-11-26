@@ -4,7 +4,7 @@ To install the CLI tool for use in your own project, execute `pip install helium
 
 ### Configuration
 
-The following environment variables can be overriden. Their defaults can be found [here](https://github.com/HeliumEdu/heliumcli/blob/d79d2becbb304f573db4d4123cd053b6dde1455d/actions/utils.py#L37).
+The following environment variables can be overriden. Their defaults can be found [here](https://github.com/HeliumEdu/heliumcli/blob/main/heliumcli/settings.py#L8).
 
 * `HELIUMCLI_GIT_PROJECT` - parent URL of all Git repos
 * `HELIUMCLI_PROJECTS` - repo name of each Git project (relative to `HELIUMCLI_GIT_PROJECT`)
