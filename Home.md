@@ -8,7 +8,7 @@ A multi-project directory structure is as follows:
 
 * root repo
   * `.gitignore` (should contain at least `/projects`)
-  * `ansible`
+  * `ansible` (for `deploy` command to work with Ansible)
     * `group_vars`
       * `all.yml`
       * `<role1>.yml`
@@ -32,7 +32,7 @@ A single-project directory structure is as follows:
 
 * repo
   * `.gitignore`
-  * `ansible`
+  * `ansible` (for `deploy` command to work with Ansible)
     * `group_vars`
       * `all.yml`
       * `<role1>.yml`
