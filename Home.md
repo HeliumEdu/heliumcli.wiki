@@ -22,7 +22,7 @@ A multi-project directory structure is as follows:
     * repo `<proj1>`
     * repo `<proj2>`
 
-The assumption is that the root repository contains a valid [Ansible project](http://docs.ansible.com/).
+If using the `helium-cli deploy` command, the root project must contain a valid [Ansible project](http://docs.ansible.com/), as illustrated by  Helium's own [deploy](https://github.com/HeliumEdu/deploy/tree/1.6.5) project prior to v1.7. If Ansible is not being used, all other `helium-cli` commands can still be used, just not the `deploy` command (see Helium's [deploy](https://github.com/HeliumEdu/deploy) project >= 1.7 for a Terraform example).
 
 ### Default Single-Project Structure
 
