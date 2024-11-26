@@ -8,7 +8,7 @@ A multi-project directory structure is as follows:
 
 * root repo
   * `.gitignore` (should contain at least `/projects`)
-  * `ansible` (for `deploy` command to work with Ansible)
+  * `ansible` (for `deploy-build` command to work with Ansible)
     * `group_vars`
       * `all.yml`
       * `<role1>.yml`
@@ -22,7 +22,7 @@ A multi-project directory structure is as follows:
     * repo `<proj1>`
     * repo `<proj2>`
 
-If using the `helium-cli deploy` command, the root project must contain a valid [Ansible project](http://docs.ansible.com/), as illustrated by  Helium's own [deploy](https://github.com/HeliumEdu/deploy/tree/1.6.5) project < 1.7. If Ansible is not being used, all other `helium-cli` commands can still be used, just not the `deploy` command (see Helium's [deploy](https://github.com/HeliumEdu/deploy) project >= 1.7 for a Terraform example).
+If using the `helium-cli deploy-build` command, the root project must contain a valid [Ansible project](http://docs.ansible.com/), as illustrated by  Helium's own [deploy](https://github.com/HeliumEdu/deploy/tree/1.6.5) project < 1.7. If Ansible is not being used, all other `helium-cli` commands can still be used, just not the `deploy-build` command (see Helium's [deploy](https://github.com/HeliumEdu/deploy) project >= 1.7 for a Terraform example).
 
 ### Default Single-Project Structure
 
@@ -32,7 +32,7 @@ A single-project directory structure is as follows:
 
 * repo
   * `.gitignore`
-  * `ansible` (for `deploy` command to work with Ansible)
+  * `ansible` (for `deploy-build` command to work with Ansible)
     * `group_vars`
       * `all.yml`
       * `<role1>.yml`
